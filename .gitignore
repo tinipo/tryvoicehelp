@@ -1,0 +1,6 @@
+model/
+model_small/
+model_en/
+__pycache__/
+*.pyc
+.env
